@@ -21,6 +21,12 @@ A fast, simple, privacy-first password vault built with Next.js 14, TypeScript, 
 
 App runs on `http://localhost:3000`.
 
+## Documentation
+- Setup: `docs/SETUP.md`
+- API Reference: `docs/API.md`
+- Deployment (free): `docs/DEPLOYMENT.md`
+- Troubleshooting: `docs/TROUBLESHOOTING.md`
+
 ## Environment Variables
 
 See `env.sample` for all variables. Required minimum:
